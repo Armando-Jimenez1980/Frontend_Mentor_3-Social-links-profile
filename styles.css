@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Variables */
+:root {
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100dvh;
+    background-color: var(--grey-900);
+}
+
+.card {
+    max-width: 21.875rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.625rem;
+    padding: 1.875rem;
+    background-color: var(--grey-800);
+    margin-bottom: 1rem;
+}
+
+.avatarsImg {
+    width: 5.313rem;
+    height: 5.313rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1.5625rem;
+}
+
+.avatarsInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatarsName {
+    font-size: 1.563rem;
+    font-weight: 700;
+    margin-bottom: 0.3125rem;
+}
+
+.avatarsLocation {
+    color: var(--green);
+    font-weight: 600;
+    font-size: 0.875rem;
+    margin-bottom: 1.50rem;
+}
+
+.avatarsInterests {
+    margin-bottom: 1.40rem;
+}
+
+.avatarsLinks {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+}
+
+.button {
+    background-color: var(--grey-700);
+    border-radius: 0.5rem;
+    padding: 0.75rem 0;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    color: var(--white);
+    transition: background-color 0.5s ease;
+}
+
+.footer {
+    background-color: var(--grey-900);
+    text-align: center;
+    color: var(--white);
+}
+
+a.footer {
+    text-decoration: underline;
+}
+
+h1,
+p {
+    color: var(--white);
+}
+
+.avatarsInterests,
+.button {
+    font-weight: 400;
+    font-size: 0.875rem;
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: var(--green);
+    color: var(--grey-900);
+}
